@@ -1,0 +1,2 @@
+# These scripts run on Linux: always check out with LF, even on Windows.
+* text=auto eol=lf

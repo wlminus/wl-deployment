@@ -1,0 +1,23 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_ecdsa*
+
+# Machine-specific settings (server IPs, users, ports)
+*.local
+*.local.*
+
+# Logs and backups
+*.log
+*.bak
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
