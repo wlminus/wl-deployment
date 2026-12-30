@@ -5,9 +5,9 @@ I'm not a Devops guys, so I want to have something that I can use right away, so
 
 ## Structure
 
-| Path      | Purpose                                         |
-| --------- | ----------------------------------------------- |
-| `create/` | Set up a brand-new VPS                          |
-| `adopt/`  | Bring an existing VPS under the same management |
-| `manage/` | Day-to-day maintenance                          |
-| `lib/`    | Helpers shared by the scripts                   |
+| Path           | Purpose                                                       |
+| -------------- | ------------------------------------------------------------- |
+| `vps-setup/`   | Set up a brand-new VPS                                        |
+| `deployment/`  | Set up application layer, let it ready for deploy application |
+| `maintenance/` | Day-to-day maintenance                                        |
+| `utils/`       | utilities                                                     |
